@@ -24,58 +24,121 @@
   <h1>JobOS AI Tracker — Privacy Policy</h1>
   <p><strong>Effective date:</strong> 2025-09-15</p>
 
-  <h2>1. Single purpose</h2>
+  <h2>1. Single Purpose</h2>
   <p>
-    The Extension has a single, narrow purpose: <strong>to help users save job posting details from job boards and company career pages into their JobOS application tracker.</strong>
-    It extracts public job posting information (title, company, location, description, job URL, salary where available) and provides a one-click workflow to save that information into the user’s JobOS account.
+    The JobOS AI Tracker Chrome extension has a single, narrow purpose:
+    <strong>to help users save job posting details from job boards and company career pages into their JobOS account.</strong>
+    The extension only runs when the user explicitly clicks the extension to save a job.
   </p>
 
-  <h2>2. Data we collect</h2>
+  <h2>2. Data We Collect</h2>
   <ul>
-    <li><strong>Website content (job posting data):</strong> job title, company name, location, job description, salary (if present), and the job posting URL.</li>
-    <li><strong>Local settings and preferences:</strong> API endpoint URL, API token (if the user enters one), and UI preferences. Stored locally in Chrome extension storage.</li>
+    <li>
+      <strong>Job posting data (user-initiated):</strong>
+      job title, company name, location, job description, salary (if available),
+      and the job posting URL from the current page.
+    </li>
+    <li>
+      <strong>Local extension data:</strong>
+      user preferences and configuration settings stored locally using Chrome extension storage.
+    </li>
   </ul>
-  <p><em>We do not collect passwords, email addresses, financial data, health data, or other PII.</em></p>
-
-  <h2>3. How data is used</h2>
   <p>
-    Job data and the current page URL are sent to your configured JobOS API endpoint when you click <strong>Save</strong>.
-    Local settings are used only for authentication and convenience. Data is never used for unrelated purposes.
+    <em>
+      The extension does not collect passwords, email addresses, financial data,
+      health data, or other sensitive personal information.
+    </em>
   </p>
 
-  <h2>4. Data sharing</h2>
+  <h2>3. Cookies & Authentication</h2>
+  <p>
+    The extension uses <strong>first-party authentication cookies</strong> from
+    <code>jobos.ai</code> to verify that the user is logged into their JobOS account
+    when making authenticated API requests.
+  </p>
+  <p>
+    Cookies are accessed <strong>only after user interaction</strong> and
+    <strong>only for JobOS domains</strong>.
+    The extension does not read, store, modify, or track cookies from third-party websites.
+  </p>
+
+  <h2>4. How Data Is Used</h2>
+  <p>
+    Extracted job data and the current page URL are sent to JobOS services
+    only when the user clicks <strong>Save Job</strong>.
+    Data is used solely to create and manage job entries in the user’s JobOS account.
+  </p>
+
+  <h2>5. Data Sharing</h2>
   <ul>
-    <li>No sale or transfer of user data to third parties.</li>
-    <li>Data is only forwarded to the JobOS endpoint you configure.</li>
+    <li>No sale, rental, or transfer of user data to third parties.</li>
+    <li>Data is transmitted only to JobOS services required for extension functionality.</li>
   </ul>
 
-  <h2>5. Data retention</h2>
-  <p>The Extension does not keep long-term copies of job data. Saved jobs are retained in your JobOS account according to its policies.</p>
+  <h2>6. Data Retention</h2>
+  <p>
+    The extension does not retain long-term copies of job data.
+    Saved job information is stored and managed according to JobOS platform policies.
+  </p>
 
-  <h2>6. Security</h2>
-  <p>API tokens are stored locally in <code>chrome.storage.local</code>. All scripts are packaged; no remote code is used.</p>
+  <h2>7. Security</h2>
+  <p>
+    All extension scripts are packaged with the extension; no remote code execution is used.
+    All communication with JobOS services occurs over secure HTTPS connections.
+  </p>
 
-  <h2>7. Permissions explained</h2>
+  <h2>8. Permissions Explained</h2>
   <ul>
-    <li><strong>activeTab:</strong> To read the current tab’s contents.</li>
-    <li><strong>scripting:</strong> To inject scripts that extract job information.</li>
-    <li><strong>tabs:</strong> To read the current tab’s URL.</li>
-    <li><strong>storage:</strong> To save user settings and API tokens locally.</li>
-    <li><strong>Host permissions:</strong> To allow extraction of job data from job boards and career sites.</li>
+    <li>
+      <strong>activeTab:</strong>
+      Allows access to the current tab only when the user clicks the extension.
+    </li>
+    <li>
+      <strong>scripting:</strong>
+      Injects a lightweight script to extract job details after user action.
+    </li>
+    <li>
+      <strong>tabs:</strong>
+      Reads the active tab’s URL to save the job link.
+    </li>
+    <li>
+      <strong>storage:</strong>
+      Stores user preferences locally.
+    </li>
+    <li>
+      <strong>cookies:</strong>
+      Authenticates the user with JobOS using first-party cookies only.
+    </li>
+    <li>
+      <strong>Host permissions:</strong>
+      Limited to JobOS domains and supported job boards, used only during user-initiated actions.
+    </li>
   </ul>
 
-  <h2>8. User controls</h2>
-  <p>You control when to save jobs. You can clear settings in extension options or uninstall to remove all local data.</p>
+  <h2>9. User Controls</h2>
+  <p>
+    Users control when the extension runs.
+    All locally stored data can be removed by clearing extension data or uninstalling the extension.
+  </p>
 
-  <h2>9. Children’s privacy</h2>
-  <p>The Extension is not intended for children under 13.</p>
+  <h2>10. Children’s Privacy</h2>
+  <p>
+    The extension is not intended for children under the age of 13.
+  </p>
 
-  <h2>10. Changes</h2>
-  <p>We may update this policy with a new effective date. Significant changes will be noted in the listing or release notes.</p>
+  <h2>11. Changes to This Policy</h2>
+  <p>
+    We may update this policy from time to time.
+    Changes will be reflected by updating the effective date.
+  </p>
 
-  <h2>11. Contact</h2>
-  <p>If you have questions, contact us at: <a href="mailto:support@jobos.ai">support@jobos.ai</a></p>
+  <h2>12. Contact</h2>
+  <p>
+    If you have questions about this policy, contact:
+    <a href="mailto:support@jobos.ai">support@jobos.ai</a>
+  </p>
 
   <p><em>Last updated: 2025-09-15</em></p>
 </body>
 </html>
+
